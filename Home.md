@@ -20,8 +20,8 @@ Update Log
 
 #### API Request URI
 
-- API Request URI Prefix: (coming soon!)
-- API Request URI example(Personal Asset Information): (coming soon!)
+- API Request URI Prefix: https://api.bcoin.sg
+- API Request URI example(Personal Asset Information): https://api.bcoin.sg/api/v1/asset/userAssetInfo
 
 #### API Specifications
 
